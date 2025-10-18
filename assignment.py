@@ -1,0 +1,20 @@
+# story creation
+nam = input("enter your name: ")
+obj = input("enter any object: ")
+plac = input("enter the place: ")
+feel = input("enter your feeling: ")
+print(nam+plac+obj+feel)
+# word format
+word = input("Enter any word")
+print(word.title())
+print(word.replace("a","*"))
+print(word.replace("e","*"))
+print(word.replace("i","*"))
+print(word.replace("o","*"))
+print(word.replace("u","*"))
+# string analysices
+sen = input("Enter any sentance: ")
+print(sen.__len__())
+print(sen.upper())
+print(sen[0])
+print(sen[-1])
